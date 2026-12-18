@@ -1,0 +1,4 @@
+interface:
+  display_name: "生信与虚拟细胞汇报"
+  short_description: "将生信分析和虚拟细胞模型评估写成简明周报、组会结论或技术摘要"
+  default_prompt: "用 $bio-report-writer 把这些笔记写成给项目负责人的周报，保留关键数字、结果的适用范围和待决定事项。"
